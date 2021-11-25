@@ -8,4 +8,4 @@
 * [Front-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
 * [Back-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
 * [Build](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/build)
-
+* [Useful Links](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/build)
