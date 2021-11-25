@@ -1,0 +1,13 @@
+# Plugin Developer Boilerplate Wiki
+
+:us: - Starter package to start developing plugins with modern PHP.
+
+:brazil: - Pacote inicial para começar a desenvolver plugins com PHP moderno.
+
+## Installation and Configuration
+
+* [Environment](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
+* [Front-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
+* [Back-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
+* [Build](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/build)
+
