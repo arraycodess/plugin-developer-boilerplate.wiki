@@ -17,7 +17,7 @@ WP-CLI is the command-line interface for WordPress.
  npm run wp-env run cli wp your-command
 ```
 
-### Requirements
+## Requirements
 * Docker
 * Node.js
 * Npm
