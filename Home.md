@@ -7,5 +7,5 @@
 * [Environment](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/environment)
 * [Front-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/front-end)
 * [Back-end](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/back-end)
-* [Build](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/build)
+* [Building](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/building)
 * [Useful Links](https://github.com/arrayevida/plugin-developer-boilerplate/wiki/useful-links)
