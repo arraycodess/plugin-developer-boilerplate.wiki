@@ -1,4 +1,4 @@
-## BUILD ZIP SHELL
+## Build ZIP Shell
 
 Build your plugin in zip format.
 
